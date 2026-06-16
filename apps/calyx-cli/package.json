@@ -1,0 +1,25 @@
+{
+  "name": "calyx-cli",
+  "version": "0.1.0",
+  "private": true,
+  "bin": {
+    "calyx": "./dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "oxlint src",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@earendil-works/pi-tui": "latest",
+    "chalk": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.0",
+    "typescript": "5.9.2"
+  }
+}
